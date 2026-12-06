@@ -1,6 +1,6 @@
 ---
 layout: home
-lede: "I want robots to learn manipulation from *existing human video*, a far larger source of data than teleoperation. That video cannot be re-shot with better cameras, so whatever a robot needs from it has to come out of what is already there. I study *which errors in recovered hand, object and camera motion a policy can tolerate*, and which are worth correcting."
+lede: "I build machine learning systems for *3D computer vision* and *AI agents*. I am interested in recovering reliable 3D structure from ordinary cameras, and in finding out which errors in that structure actually matter for robots and other systems that act on it."
 highlights:
   - stat: "#1"
     label: "Ranked master's project in Information & Electrical Engineering, Cambridge"
