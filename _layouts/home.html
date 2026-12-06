@@ -11,10 +11,11 @@ layout: default
 
     <nav class="toc" aria-label="Sections">
       <a href="#about">About</a>
-      <a href="#news">News</a>
       <a href="#research">Research</a>
+      <a href="#news">News</a>
       <a href="#projects">Projects</a>
       <a href="#experience">Experience</a>
+      <a href="#honors">Honors</a>
     </nav>
 
     <ul class="links">
@@ -46,6 +47,23 @@ layout: default
       {% endif %}
     </section>
 
+    <section class="sec" id="research">
+      <h2 class="sec__label">Research</h2>
+      {% if page.research_lede %}<p class="sec__intro">{{ page.research_lede }}</p>{% endif %}
+      {% for r in site.data.research %}
+      <article class="work">
+        <figure class="work__fig"><img src="{{ r.image | relative_url }}" alt="{{ r.alt }}" loading="lazy"></figure>
+        <div>
+          <p class="work__meta">{{ r.venue }} · {{ r.year }}</p>
+          <h3 class="work__title">{{ r.title }}</h3>
+          <p class="work__by">{{ r.authors }}</p>
+          <p class="work__desc">{{ r.summary }}</p>
+          {% if r.awards %}<ul class="tags">{% for a in r.awards %}<li>{{ a }}</li>{% endfor %}</ul>{% endif %}
+        </div>
+      </article>
+      {% endfor %}
+    </section>
+
     <section class="sec" id="news">
       <h2 class="sec__label">News</h2>
       <ul class="news">
@@ -59,22 +77,6 @@ layout: default
         </ul>
       </details>
       {% endif %}
-    </section>
-
-    <section class="sec" id="research">
-      <h2 class="sec__label">Research</h2>
-      {% for r in site.data.research %}
-      <article class="work">
-        <figure class="work__fig"><img src="{{ r.image | relative_url }}" alt="{{ r.alt }}" loading="lazy"></figure>
-        <div>
-          <p class="work__meta">{{ r.venue }} · {{ r.year }}</p>
-          <h3 class="work__title">{{ r.title }}</h3>
-          <p class="work__by">{{ r.authors }}</p>
-          <p class="work__desc">{{ r.summary }}</p>
-          {% if r.awards %}<ul class="tags">{% for a in r.awards %}<li>{{ a }}</li>{% endfor %}</ul>{% endif %}
-        </div>
-      </article>
-      {% endfor %}
     </section>
 
     <section class="sec" id="projects">

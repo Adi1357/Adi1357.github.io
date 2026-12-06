@@ -1,3 +1,10 @@
+# HELD pending Adi's OK (6 Dec): Dream Machines start is in every submitted statement,
+# but his job plans are in flux. Uncomment to publish.
+# - role: Researcher
+#   org: Dream Machines
+#   date: From Jan 2027
+#   note: "Robot learning start-up in Zurich: robots learn factory tasks from human demonstrations."
+
 # Experience, newest first. current: true marks the filled dot.
 
 - role: Founding Engineer
