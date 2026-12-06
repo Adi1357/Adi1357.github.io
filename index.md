@@ -1,6 +1,6 @@
 ---
 layout: home
-lede: "I want robots to learn manipulation from *existing human video*, a far larger source of data than teleoperation. That video cannot be re-shot with better cameras, so the people, objects and motion in it have to be recovered in 3D from what is already there. I study *which errors in that recovered motion a policy can tolerate*, and which are worth correcting."
+lede: "I want robots to learn manipulation from *existing human video*, a far larger source of data than teleoperation. That video cannot be re-shot with better cameras, so whatever a robot needs from it has to come out of what is already there. I study *which errors in recovered hand, object and camera motion a policy can tolerate*, and which are worth correcting."
 highlights:
   - stat: "#1"
     label: "Ranked master's project in Information & Electrical Engineering, Cambridge"

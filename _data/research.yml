@@ -25,4 +25,4 @@
   year: 2026
   image: /images/research-sr.jpg
   alt: "Ground-truth depth of a person beside the residual network's error map"
-  summary: "Pretrained super-resolution models (SwinIR, HAT, Real-ESRGAN) lost to plain nearest-neighbour upscaling on voxel depth, because they assume the soft edges of photographs rather than hard voxel edges. Correcting only the boundaries with a sub-1M-parameter residual network cut depth error by 40%, while a U-Net 33× larger collapsed: building on known geometry can beat model scaling."
+  summary: "Pretrained super-resolution models (SwinIR, HAT, Real-ESRGAN) lost to plain nearest-neighbour upscaling on voxel depth, because they assume the soft edges of photographs rather than hard voxel edges. Correcting only the boundaries with a sub-1M-parameter residual network cut depth error by 40%, while a U-Net 33× larger collapsed on unseen subjects: building on known geometry can beat model scaling."
