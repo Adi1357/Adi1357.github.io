@@ -49,7 +49,6 @@ layout: default
 
     <section class="sec" id="research">
       <h2 class="sec__label">Research</h2>
-      {% if page.research_lede %}<p class="sec__intro">{{ page.research_lede }}</p>{% endif %}
       {% for r in site.data.research %}
       <article class="work">
         <figure class="work__fig"><img src="{{ r.image | relative_url }}" alt="{{ r.alt }}" loading="lazy"></figure>

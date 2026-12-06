@@ -19,7 +19,6 @@ open_to:
     - Manipulation
     - World models
     - AI agents
-research_lede: "My aim is to enable robots to learn manipulation from existing human video, a far larger source of data than teleoperation. Learning from it usually means recovering hands, objects and cameras in 3D, and those estimates are imperfect. Rather than chase a perfect reconstruction, I want to find which parts a policy actually needs, how uncertain they are, and which flaws are worth correcting: scale and camera motion first, then temporal and contact effects. The point is to turn video that already exists into training data at scale."
 news:
   - date: "Nov 2026"
     text: "Studied which 3D errors matter for robot learning on 100 <a href=\"https://droid-dataset.github.io/\">DROID</a> clips: crude depth at the right scale beat detailed depth at the wrong one."
