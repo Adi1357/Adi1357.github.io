@@ -6,7 +6,7 @@
   year: 2026
   image: /images/research-droid.jpg
   alt: "DROID robot camera frames beside depth warped from video-derived 3D"
-  summary: "On 100 DROID robot clips, I tested whether video-derived 3D is good enough to recover how the camera moved between two frames, picking the true motion out of 16 candidates (chance 6%). A flat plane at the typical scene distance succeeded on 85% of clips, against 66% for an off-the-shelf monocular depth network that placed scenes 2.5× too far; rescaling that network alone recovered most of the gap, to 80%. Crude depth at the right scale mattered more than detailed depth at the wrong one, and errors of just 2° and 2 cm in camera motion appeared similarly costly. This is one dataset and a short-horizon test, so it points a direction rather than settling it."
+  summary: "On 100 DROID robot clips, I tested whether video-derived 3D is good enough to recover how the camera moved between two frames, picking the true motion out of 16 candidates (chance 6%). A flat plane at the typical scene distance succeeded on 85% of clips, against 66% for an off-the-shelf monocular depth network that placed scenes 2.5× too far; rescaling that network alone recovered most of the gap, to 81%. Crude depth at the right scale mattered more than detailed depth at the wrong one, and errors of just 2° and 2 cm in camera motion appeared similarly costly. This is one dataset and a short-horizon test, so it points a direction rather than settling it."
 
 - title: "AI-Powered 3D Scene Transmission: 3D Human Telepresence from Three Webcams"
   authors: "<strong>Aditya Jain</strong>, supervised by Dr. Matthew A. Johnson (Microsoft)"
